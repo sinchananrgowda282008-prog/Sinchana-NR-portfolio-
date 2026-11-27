@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sinchana NR | Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b1020;
+      --surface: #121a2e;
+      --text: #f4f7ff;
+      --muted: #aab5cf;
+      --accent: #8b9cff;
+      --accent2: #65e6c4;
+      --border: rgba(255,255,255,.12);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: radial-gradient(circle at top right, #202c52 0, var(--bg) 42%);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { width: min(1100px, 90%); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(11,16,32,.86); backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    nav { min-height: 70px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+    .brand { font-weight: 800; letter-spacing: .5px; color: var(--accent2); }
+    .nav-links { display: flex; gap: 22px; flex-wrap: wrap; font-size: .94rem; color: var(--muted); }
+    .nav-links a:hover { color: var(--text); }
+    .hero { min-height: 78vh; display: grid; grid-template-columns: 1.3fr .7fr; align-items: center; gap: 40px; padding: 70px 0; }
+    .eyebrow { color: var(--accent2); text-transform: uppercase; letter-spacing: 2px; font-size: .8rem; font-weight: 700; }
+    h1 { font-size: clamp(2.7rem, 7vw, 5.3rem); line-height: 1.08; margin: 15px 0; }
+    h1 span { color: var(--accent); }
+    .intro { max-width: 650px; color: var(--muted); font-size: 1.12rem; }
+    .buttons { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 28px; }
+    .button { display: inline-block; padding: 12px 20px; border-radius: 12px; font-weight: 700; border: 1px solid var(--border); transition: .2s; }
+    .primary { background: var(--accent); color: #10162b; border-color: transparent; }
+    .button:hover { transform: translateY(-3px); }
+    .profile-card { background: linear-gradient(145deg, rgba(139,156,255,.18), rgba(101,230,196,.08)); border: 1px solid var(--border); border-radius: 28px; padding: 28px; box-shadow: 0 20px 60px rgba(0,0,0,.22); }
+    .avatar { width: 130px; height: 130px; margin: 0 auto 20px; display: grid; place-items: center; border-radius: 50%; font-size: 2.6rem; font-weight: 800; color: #10162b; background: linear-gradient(135deg, var(--accent), var(--accent2)); }
+    .profile-card h2 { text-align: center; font-size: 1.3rem; }
+    .profile-card p { text-align: center; color: var(--muted); margin-top: 7px; }
+    .mini-info { margin-top: 24px; padding-top: 18px; border-top: 1px solid var(--border); color: var(--muted); font-size: .92rem; }
+    section { padding: 76px 0; }
+    .section-title { font-size: clamp(1.8rem, 4vw, 2.6rem); margin-bottom: 12px; }
+    .section-subtitle { color: var(--muted); margin-bottom: 30px; max-width: 700px; }
+    .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 24px; }
+    .card h3 { margin-bottom: 10px; color: var(--accent2); }
+    .card p, .card li { color: var(--muted); }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skill { padding: 9px 14px; background: rgba(139,156,255,.12); border: 1px solid rgba(139,156,255,.28); border-radius: 999px; color: #dce2ff; }
+    .project-card { display: flex; flex-direction: column; min-height: 200px; }
+    .project-card p { flex: 1; }
+    .tag { display: inline-block; font-size: .78rem; color: var(--accent2); margin-top: 15px; }
+    .contact-box { background: linear-gradient(135deg, rgba(139,156,255,.16), rgba(101,230,196,.1)); border: 1px solid var(--border); border-radius: 24px; padding: 32px; }
+    footer { padding: 26px 0; text-align: center; color: var(--muted); border-top: 1px solid var(--border); font-size: .9rem; }
+    @media (max-width: 760px) {
+      .hero { grid-template-columns: 1fr; min-height: auto; padding: 60px 0; }
+      .profile-card { max-width: 420px; }
+      .grid { grid-template-columns: 1fr; }
+      nav { align-items: flex-start; padding: 16px 0; flex-direction: column; }
+      .nav-links { gap: 14px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <nav class="container">
+      <a class="brand" href="#home">SINCHANA NR</a>
+      <div class="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div>
+        <p class="eyebrow">Student Portfolio</p>
+        <h1>Hello, I'm<br><span>Sinchana NR</span></h1>
+        <p class="intro">An Artificial Intelligence and Data Science engineering student at Rajeev Institute of Technology. I'm interested in learning new technologies, solving problems, and building useful projects.</p>
+        <div class="buttons">
+          <a class="button primary" href="#projects">Explore my work</a>
+          <a class="button" href="#contact">Get in touch</a>
+        </div>
+      </div>
+      <aside class="profile-card">
+        <div class="avatar" aria-label="Initials SN">SN</div>
+        <h2>Sinchana NR</h2>
+        <p>BE Student · AI &amp; Data Science</p>
+        <div class="mini-info">
+          <p><strong>College:</strong> Rajeev Institute of Technology</p>
+          <p><strong>Branch:</strong> Artificial Intelligence and Data Science</p>
+          <p><strong>Focus:</strong> Learning · Innovation · Projects</p>
+        </div>
+      </aside>
+    </section>
+
+    <section id="about">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <p class="section-subtitle">I'm an engineering student exploring the world of AI, data, and software development. I enjoy improving my technical knowledge and applying what I learn through practical work.</p>
+        <div class="grid">
+          <article class="card">
+            <h3>My Goal</h3>
+            <p>Build a strong foundation in programming, artificial intelligence, and data science while developing projects that solve real-world problems.</p>
+          </article>
+          <article class="card">
+            <h3>What I Value</h3>
+            <p>Curiosity, teamwork, consistency, creativity, and continuous learning.</p>
+          </article>
+          <article class="card">
+            <h3>My Approach</h3>
+            <p>Learn concepts step by step, practise regularly, and turn ideas into simple, useful solutions.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <h2 class="section-title">Education</h2>
+        <div class="card">
+          <h3>Bachelor of Engineering (BE)</h3>
+          <p><strong>Rajeev Institute of Technology</strong></p>
+          <p>Branch: Artificial Intelligence and Data Science</p>
+          <p>Currently pursuing engineering studies.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2 class="section-title">Skills &amp; Interests</h2>
+        <p class="section-subtitle">Add or update these skills as you gain experience.</p>
+        <div class="skills">
+          <span class="skill">Python</span>
+          <span class="skill">C Programming</span>
+          <span class="skill">HTML</span>
+          <span class="skill">CSS</span>
+          <span class="skill">JavaScript</span>
+          <span class="skill">Problem Solving</span>
+          <span class="skill">Artificial Intelligence</span>
+          <span class="skill">Data Science</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <p class="section-subtitle">A few project ideas you can replace with your completed work.</p>
+        <div class="grid">
+          <article class="card project-card">
+            <h3>Smart Traffic Signal</h3>
+            <p>A concept for improving traffic flow by adjusting signal timing based on traffic density.</p>
+            <span class="tag">Idea · Smart City</span>
+          </article>
+          <article class="card project-card">
+            <h3>Smart Dustbin</h3>
+            <p>A smart waste-bin concept that can detect when it is full and support better waste management.</p>
+            <span class="tag">Idea · IoT</span>
+          </article>
+          <article class="card project-card">
+            <h3>Personal Portfolio</h3>
+            <p>A responsive website built with HTML, CSS, and JavaScript to introduce my education, skills, and projects.</p>
+            <span class="tag">Web Development</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="contact-box">
+          <h2 class="section-title">Let's Connect</h2>
+          <p class="section-subtitle">I'm open to learning opportunities, collaborations, and student projects.</p>
+          <!-- Add your email and profile links below when ready. -->
+          <p><strong>Name:</strong> Sinchana NR</p>
+          <p><strong>College:</strong> Rajeev Institute of Technology</p>
+          <div class="buttons">
+            <a class="button primary" href="mailto:your.email@example.com">Email Me</a>
+            <a class="button" href="#home">Back to top ↑</a>
+          </div>
+          <p style="color: var(--muted); font-size: .85rem; margin-top: 12px;">Replace the sample email address with your own before publishing.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="year"></span> Sinchana NR · Student Portfolio</div>
+  </footer>
+
+  <script>
+    // JavaScript: automatically displays the current year.
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
